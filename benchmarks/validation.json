@@ -1,0 +1,1247 @@
+{
+  "groups": {
+    "matpes_r2scan/raw": {
+      "fp32": {
+        "rms": 5.394422451602881e-06,
+        "maximum": 2.704166122066698e-05,
+        "energy_per_atom": 3.1631408982472444e-06,
+        "stress_max": 2.9364950569071846e-07
+      },
+      "jet": {
+        "rms": 1.3816056848764054e-06,
+        "maximum": 4.915874201733006e-06,
+        "energy_per_atom": 1.5931764979166688e-06,
+        "stress_max": 2.0695084793770357e-07
+      },
+      "passed": true
+    },
+    "matpes_r2scan/raw/call1": {
+      "fp32": {
+        "rms": 5.394422451602881e-06,
+        "maximum": 2.704166122066698e-05,
+        "energy_per_atom": 3.1631408982472444e-06,
+        "stress_max": 2.9364950569071846e-07
+      },
+      "jet": {
+        "rms": 1.456315834499398e-06,
+        "maximum": 5.830235055320765e-06,
+        "energy_per_atom": 1.5931764979166688e-06,
+        "stress_max": 2.206457804937445e-07
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "matpes_r2scan/raw/call2": {
+      "fp32": {
+        "rms": 5.394422451602881e-06,
+        "maximum": 2.704166122066698e-05,
+        "energy_per_atom": 3.1631408982472444e-06,
+        "stress_max": 2.9364950569071846e-07
+      },
+      "jet": {
+        "rms": 1.4021071286243858e-06,
+        "maximum": 4.91214776024429e-06,
+        "energy_per_atom": 8.010125469581908e-07,
+        "stress_max": 2.106761382361655e-07
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "matpes_r2scan/s3": {
+      "fp32": {
+        "rms": 4.340638012982158e-06,
+        "maximum": 2.3407315286105845e-05,
+        "energy_per_atom": 3.16875472966179e-06,
+        "stress_max": 2.650221194097635e-07
+      },
+      "jet": {
+        "rms": 1.3999435405836708e-06,
+        "maximum": 7.833000493950859e-06,
+        "energy_per_atom": 1.6041063739013385e-06,
+        "stress_max": 7.456557437127143e-08
+      },
+      "passed": true
+    },
+    "matpes_r2scan/s3/call1": {
+      "fp32": {
+        "rms": 4.340638012982158e-06,
+        "maximum": 2.3407315286105845e-05,
+        "energy_per_atom": 3.16875472966179e-06,
+        "stress_max": 2.650221194097635e-07
+      },
+      "jet": {
+        "rms": 1.4511737009393645e-06,
+        "maximum": 8.534830895745582e-06,
+        "energy_per_atom": 7.965414804781782e-07,
+        "stress_max": 1.0686362333922617e-07
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "matpes_r2scan/s3/call2": {
+      "fp32": {
+        "rms": 4.340638012982158e-06,
+        "maximum": 2.3407315286105845e-05,
+        "energy_per_atom": 3.16875472966179e-06,
+        "stress_max": 2.650221194097635e-07
+      },
+      "jet": {
+        "rms": 1.4037133119360876e-06,
+        "maximum": 7.613208366341606e-06,
+        "energy_per_atom": 1.6041063739013385e-06,
+        "stress_max": 7.829086466973334e-08
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "mp_pbe_refit_add/raw": {
+      "fp32": {
+        "rms": 4.984145891467668e-06,
+        "maximum": 1.947203788221774e-05,
+        "energy_per_atom": 2.5036169439829337e-06,
+        "stress_max": 2.2193759594642173e-07
+      },
+      "jet": {
+        "rms": 1.3812813311090067e-06,
+        "maximum": 4.939465106851282e-06,
+        "energy_per_atom": 1.923668128789302e-06,
+        "stress_max": 1.6304100904844347e-07
+      },
+      "passed": true
+    },
+    "mp_pbe_refit_add/raw/call1": {
+      "fp32": {
+        "rms": 4.984145891467668e-06,
+        "maximum": 1.947203788221774e-05,
+        "energy_per_atom": 2.5036169439829337e-06,
+        "stress_max": 2.2193759594642173e-07
+      },
+      "jet": {
+        "rms": 1.4230384012960145e-06,
+        "maximum": 5.681825367753746e-06,
+        "energy_per_atom": 1.446830970586177e-06,
+        "stress_max": 1.8794943469635245e-07
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "mp_pbe_refit_add/raw/call2": {
+      "fp32": {
+        "rms": 4.984145891467668e-06,
+        "maximum": 1.947203788221774e-05,
+        "energy_per_atom": 2.5036169439829337e-06,
+        "stress_max": 2.2193759594642173e-07
+      },
+      "jet": {
+        "rms": 1.3954483024434657e-06,
+        "maximum": 5.170433095225135e-06,
+        "energy_per_atom": 1.923668128789302e-06,
+        "stress_max": 1.626335554220492e-07
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "mp_pbe_refit_add/s3": {
+      "fp32": {
+        "rms": 3.8337527369108545e-06,
+        "maximum": 1.6166262053030067e-05,
+        "energy_per_atom": 2.1876223532520572e-06,
+        "stress_max": 2.2956232238659918e-07
+      },
+      "jet": {
+        "rms": 1.3519482079865803e-06,
+        "maximum": 7.569817007176127e-06,
+        "energy_per_atom": 1.4466585431804901e-06,
+        "stress_max": 5.400801707158148e-08
+      },
+      "passed": true
+    },
+    "mp_pbe_refit_add/s3/call1": {
+      "fp32": {
+        "rms": 3.8337527369108545e-06,
+        "maximum": 1.6166262053030067e-05,
+        "energy_per_atom": 2.1876223532520572e-06,
+        "stress_max": 2.2956232238659918e-07
+      },
+      "jet": {
+        "rms": 1.4028999171004593e-06,
+        "maximum": 8.50102310962636e-06,
+        "energy_per_atom": 1.4466585431804901e-06,
+        "stress_max": 8.28751483398539e-08
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "mp_pbe_refit_add/s3/call2": {
+      "fp32": {
+        "rms": 3.8337527369108545e-06,
+        "maximum": 1.6166262053030067e-05,
+        "energy_per_atom": 2.1876223532520572e-06,
+        "stress_max": 2.2956232238659918e-07
+      },
+      "jet": {
+        "rms": 1.3813832722768854e-06,
+        "maximum": 8.08018177806541e-06,
+        "energy_per_atom": 1.4466585431804901e-06,
+        "stress_max": 5.400801707158148e-08
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "spice_wB97M/raw": {
+      "fp32": {
+        "rms": 5.635717217879785e-06,
+        "maximum": 2.5434839931358366e-05,
+        "energy_per_atom": 7.377808186801203e-05,
+        "stress_max": 2.605014222320512e-07
+      },
+      "jet": {
+        "rms": 1.4202815743625026e-06,
+        "maximum": 5.155706027548668e-06,
+        "energy_per_atom": 7.377808186801203e-05,
+        "stress_max": 1.9408691324246385e-07
+      },
+      "passed": true
+    },
+    "spice_wB97M/raw/call1": {
+      "fp32": {
+        "rms": 5.635717217879785e-06,
+        "maximum": 2.5434839931358366e-05,
+        "energy_per_atom": 7.377808186801203e-05,
+        "stress_max": 2.605014222320512e-07
+      },
+      "jet": {
+        "rms": 1.5268008001810875e-06,
+        "maximum": 7.32605488076854e-06,
+        "energy_per_atom": 7.377808186801203e-05,
+        "stress_max": 2.013606644479804e-07
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "spice_wB97M/raw/call2": {
+      "fp32": {
+        "rms": 5.635717217879785e-06,
+        "maximum": 2.5434839931358366e-05,
+        "energy_per_atom": 7.377808186801203e-05,
+        "stress_max": 2.605014222320512e-07
+      },
+      "jet": {
+        "rms": 1.4127953810565152e-06,
+        "maximum": 5.26001416306654e-06,
+        "energy_per_atom": 7.377808186801203e-05,
+        "stress_max": 2.052627841378496e-07
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "spice_wB97M/s3": {
+      "fp32": {
+        "rms": 4.491235241782435e-06,
+        "maximum": 2.4152504632227872e-05,
+        "energy_per_atom": 7.376649328863196e-05,
+        "stress_max": 3.007437881438757e-07
+      },
+      "jet": {
+        "rms": 1.4658073147236762e-06,
+        "maximum": 8.486628572060978e-06,
+        "energy_per_atom": 7.376649328863196e-05,
+        "stress_max": 8.854716493020276e-08
+      },
+      "passed": true
+    },
+    "spice_wB97M/s3/call1": {
+      "fp32": {
+        "rms": 4.491235241782435e-06,
+        "maximum": 2.4152504632227872e-05,
+        "energy_per_atom": 7.376649328863196e-05,
+        "stress_max": 3.007437881438757e-07
+      },
+      "jet": {
+        "rms": 1.4370273835336476e-06,
+        "maximum": 8.267350308958227e-06,
+        "energy_per_atom": 7.376649328863196e-05,
+        "stress_max": 6.338096909461188e-08
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "spice_wB97M/s3/call2": {
+      "fp32": {
+        "rms": 4.491235241782435e-06,
+        "maximum": 2.4152504632227872e-05,
+        "energy_per_atom": 7.376649328863196e-05,
+        "stress_max": 3.007437881438757e-07
+      },
+      "jet": {
+        "rms": 1.4724081717950192e-06,
+        "maximum": 8.065670768334782e-06,
+        "energy_per_atom": 7.376649328863196e-05,
+        "stress_max": 6.619542313943128e-08
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "oc20_usemppbe/raw": {
+      "fp32": {
+        "rms": 5.066969111394717e-06,
+        "maximum": 2.0802628390825806e-05,
+        "energy_per_atom": 2.437111192913714e-06,
+        "stress_max": 4.618816845901319e-07
+      },
+      "jet": {
+        "rms": 1.3147506096862726e-06,
+        "maximum": 4.583679798275675e-06,
+        "energy_per_atom": 7.334048426343998e-07,
+        "stress_max": 1.9976520254302854e-07
+      },
+      "passed": true
+    },
+    "oc20_usemppbe/raw/call1": {
+      "fp32": {
+        "rms": 5.066969111394717e-06,
+        "maximum": 2.0802628390825806e-05,
+        "energy_per_atom": 2.437111192913714e-06,
+        "stress_max": 4.618816845901319e-07
+      },
+      "jet": {
+        "rms": 1.397370768849926e-06,
+        "maximum": 5.2950881456181875e-06,
+        "energy_per_atom": 7.334048426343998e-07,
+        "stress_max": 2.056619656624903e-07
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "oc20_usemppbe/raw/call2": {
+      "fp32": {
+        "rms": 5.066969111394717e-06,
+        "maximum": 2.0802628390825806e-05,
+        "energy_per_atom": 2.437111192913714e-06,
+        "stress_max": 4.618816845901319e-07
+      },
+      "jet": {
+        "rms": 1.3164326757810258e-06,
+        "maximum": 4.96365940871879e-06,
+        "energy_per_atom": 5.472960187008164e-07,
+        "stress_max": 1.8300139619994993e-07
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "oc20_usemppbe/s3": {
+      "fp32": {
+        "rms": 3.859551368191633e-06,
+        "maximum": 1.6687047268426625e-05,
+        "energy_per_atom": 2.4269133973575663e-06,
+        "stress_max": 2.4107779972130927e-07
+      },
+      "jet": {
+        "rms": 1.355497574185415e-06,
+        "maximum": 7.728016870288401e-06,
+        "energy_per_atom": 5.403076737392814e-07,
+        "stress_max": 6.869704269850396e-08
+      },
+      "passed": true
+    },
+    "oc20_usemppbe/s3/call1": {
+      "fp32": {
+        "rms": 3.859551368191633e-06,
+        "maximum": 1.6687047268426625e-05,
+        "energy_per_atom": 2.4269133973575663e-06,
+        "stress_max": 2.4107779972130927e-07
+      },
+      "jet": {
+        "rms": 1.3937767648620715e-06,
+        "maximum": 8.034307216263359e-06,
+        "energy_per_atom": 7.362751066608553e-07,
+        "stress_max": 8.539720736458478e-08
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "oc20_usemppbe/s3/call2": {
+      "fp32": {
+        "rms": 3.859551368191633e-06,
+        "maximum": 1.6687047268426625e-05,
+        "energy_per_atom": 2.4269133973575663e-06,
+        "stress_max": 2.4107779972130927e-07
+      },
+      "jet": {
+        "rms": 1.360892593389436e-06,
+        "maximum": 7.576211290626078e-06,
+        "energy_per_atom": 5.403076737392814e-07,
+        "stress_max": 7.14910104223504e-08
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "omol/raw": {
+      "fp32": {
+        "rms": 5.7728544989974805e-06,
+        "maximum": 2.6150591173224047e-05,
+        "energy_per_atom": 0.00038298392901197075,
+        "stress_max": 3.483576751991957e-07
+      },
+      "jet": {
+        "rms": 1.3736359722718655e-06,
+        "maximum": 5.282138915707613e-06,
+        "energy_per_atom": 0.00038298392901197075,
+        "stress_max": 2.0840392891269266e-07
+      },
+      "passed": true
+    },
+    "omol/raw/call1": {
+      "fp32": {
+        "rms": 5.7728544989974805e-06,
+        "maximum": 2.6150591173224047e-05,
+        "energy_per_atom": 0.00038298392901197075,
+        "stress_max": 3.483576751991957e-07
+      },
+      "jet": {
+        "rms": 1.4767066464511087e-06,
+        "maximum": 6.4000856067440715e-06,
+        "energy_per_atom": 0.00038298392901197075,
+        "stress_max": 2.1825969609423623e-07
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "omol/raw/call2": {
+      "fp32": {
+        "rms": 5.7728544989974805e-06,
+        "maximum": 2.6150591173224047e-05,
+        "energy_per_atom": 0.00038298392901197075,
+        "stress_max": 3.483576751991957e-07
+      },
+      "jet": {
+        "rms": 1.3847576175995263e-06,
+        "maximum": 4.9841156808394516e-06,
+        "energy_per_atom": 0.00038298392901197075,
+        "stress_max": 2.195797998080784e-07
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "omol/s3": {
+      "fp32": {
+        "rms": 4.64753055345404e-06,
+        "maximum": 2.3087111543140804e-05,
+        "energy_per_atom": 0.0003829896998164865,
+        "stress_max": 2.2762318758334787e-07
+      },
+      "jet": {
+        "rms": 1.4221454810110589e-06,
+        "maximum": 7.840213530330847e-06,
+        "energy_per_atom": 0.0003829896998164865,
+        "stress_max": 7.777854633267411e-08
+      },
+      "passed": true
+    },
+    "omol/s3/call1": {
+      "fp32": {
+        "rms": 4.64753055345404e-06,
+        "maximum": 2.3087111543140804e-05,
+        "energy_per_atom": 0.0003829896998164865,
+        "stress_max": 2.2762318758334787e-07
+      },
+      "jet": {
+        "rms": 1.4658196165154505e-06,
+        "maximum": 8.29221557146001e-06,
+        "energy_per_atom": 0.0003829896998164865,
+        "stress_max": 1.0942141814851425e-07
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "omol/s3/call2": {
+      "fp32": {
+        "rms": 4.64753055345404e-06,
+        "maximum": 2.3087111543140804e-05,
+        "energy_per_atom": 0.0003829896998164865,
+        "stress_max": 2.2762318758334787e-07
+      },
+      "jet": {
+        "rms": 1.450048242589964e-06,
+        "maximum": 8.173627012043189e-06,
+        "energy_per_atom": 0.0003829896998164865,
+        "stress_max": 7.40532560342122e-08
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "omat_pbe/raw": {
+      "fp32": {
+        "rms": 5.189383009004599e-06,
+        "maximum": 2.0103411143300443e-05,
+        "energy_per_atom": 2.1826447795803006e-06,
+        "stress_max": 2.9575524029042816e-07
+      },
+      "jet": {
+        "rms": 1.3920816231544257e-06,
+        "maximum": 5.041046056614151e-06,
+        "energy_per_atom": 6.626735753075884e-07,
+        "stress_max": 2.1824179088144203e-07
+      },
+      "passed": true
+    },
+    "omat_pbe/raw/call1": {
+      "fp32": {
+        "rms": 5.189383009004599e-06,
+        "maximum": 2.0103411143300443e-05,
+        "energy_per_atom": 2.1826447795803006e-06,
+        "stress_max": 2.9575524029042816e-07
+      },
+      "jet": {
+        "rms": 1.4530713514764159e-06,
+        "maximum": 5.853579065906445e-06,
+        "energy_per_atom": 1.1324780791041763e-06,
+        "stress_max": 2.1837186535520348e-07
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "omat_pbe/raw/call2": {
+      "fp32": {
+        "rms": 5.189383009004599e-06,
+        "maximum": 2.0103411143300443e-05,
+        "energy_per_atom": 2.1826447795803006e-06,
+        "stress_max": 2.9575524029042816e-07
+      },
+      "jet": {
+        "rms": 1.3717895423054258e-06,
+        "maximum": 4.9479137991526034e-06,
+        "energy_per_atom": 6.626735753075884e-07,
+        "stress_max": 2.1620452274947067e-07
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "omat_pbe/s3": {
+      "fp32": {
+        "rms": 3.967565258462431e-06,
+        "maximum": 1.766674415571226e-05,
+        "energy_per_atom": 2.1852807385869255e-06,
+        "stress_max": 2.3136157914667443e-07
+      },
+      "jet": {
+        "rms": 1.3877648528409926e-06,
+        "maximum": 7.648800901940978e-06,
+        "energy_per_atom": 1.132011555134394e-06,
+        "stress_max": 7.692218575668965e-08
+      },
+      "passed": true
+    },
+    "omat_pbe/s3/call1": {
+      "fp32": {
+        "rms": 3.967565258462431e-06,
+        "maximum": 1.766674415571226e-05,
+        "energy_per_atom": 2.1852807385869255e-06,
+        "stress_max": 2.3136157914667443e-07
+      },
+      "jet": {
+        "rms": 1.4150318046408524e-06,
+        "maximum": 8.020030207014917e-06,
+        "energy_per_atom": 1.132011555134394e-06,
+        "stress_max": 8.080023839579769e-08
+      },
+      "passed": true,
+      "phases": [
+        "eager",
+        "replay",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager",
+        "eager"
+      ]
+    },
+    "omat_pbe/s3/call2": {
+      "fp32": {
+        "rms": 3.967565258462431e-06,
+        "maximum": 1.766674415571226e-05,
+        "energy_per_atom": 2.1852807385869255e-06,
+        "stress_max": 2.3136157914667443e-07
+      },
+      "jet": {
+        "rms": 1.3960404885601215e-06,
+        "maximum": 7.350777678064024e-06,
+        "energy_per_atom": 1.132011555134394e-06,
+        "stress_max": 7.936690751505528e-08
+      },
+      "passed": true,
+      "phases": [
+        "capture",
+        "replay",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture",
+        "capture"
+      ]
+    },
+    "omat_pbe/AlSiO432": {
+      "fp32": {
+        "rms": 6.613854674786332e-06,
+        "maximum": 2.5689793791982413e-05,
+        "energy_per_atom": 8.94666816167147e-06,
+        "stress_max": 2.5434688755415075e-07
+      },
+      "jet": {
+        "rms": 1.0948169997798463e-06,
+        "maximum": 3.3865375268227194e-06,
+        "energy_per_atom": 8.94666816167147e-06,
+        "stress_max": 8.698283604242213e-08
+      },
+      "passed": true
+    },
+    "omat_pbe/AlSiO432/call1": {
+      "fp32": {
+        "rms": 6.613854674786332e-06,
+        "maximum": 2.5689793791982413e-05,
+        "energy_per_atom": 8.94666816167147e-06,
+        "stress_max": 2.5434688755415075e-07
+      },
+      "jet": {
+        "rms": 1.0786185987335052e-06,
+        "maximum": 3.53135413527772e-06,
+        "energy_per_atom": 8.94666816167147e-06,
+        "stress_max": 7.806752432351627e-08
+      },
+      "passed": true,
+      "phases": [
+        "eager"
+      ]
+    },
+    "omat_pbe/AlSiO432/call2": {
+      "fp32": {
+        "rms": 6.613854674786332e-06,
+        "maximum": 2.5689793791982413e-05,
+        "energy_per_atom": 8.94666816167147e-06,
+        "stress_max": 2.5434688755415075e-07
+      },
+      "jet": {
+        "rms": 1.1150387628325278e-06,
+        "maximum": 3.504815493798885e-06,
+        "energy_per_atom": 8.94666816167147e-06,
+        "stress_max": 8.698283604242213e-08
+      },
+      "passed": true,
+      "phases": [
+        "capture"
+      ]
+    },
+    "omat_pbe/AlSiO2000": {
+      "fp32": {
+        "rms": 1.0028166187835714e-05,
+        "maximum": 4.107761096044937e-05,
+        "energy_per_atom": 1.4240902757592267e-05,
+        "stress_max": 1.5609235620196726e-07
+      },
+      "jet": {
+        "rms": 1.3128835146450085e-06,
+        "maximum": 4.210292359946299e-06,
+        "energy_per_atom": 1.4240902757592267e-05,
+        "stress_max": 7.37211185719306e-08
+      },
+      "passed": true
+    },
+    "omat_pbe/AlSiO2000/call1": {
+      "fp32": {
+        "rms": 1.0028166187835714e-05,
+        "maximum": 4.107761096044937e-05,
+        "energy_per_atom": 1.4240902757592267e-05,
+        "stress_max": 1.5609235620196726e-07
+      },
+      "jet": {
+        "rms": 1.3306994295230274e-06,
+        "maximum": 4.412961796672332e-06,
+        "energy_per_atom": 1.3752621507592266e-05,
+        "stress_max": 7.305665579351167e-08
+      },
+      "passed": true,
+      "phases": [
+        "eager"
+      ]
+    },
+    "omat_pbe/AlSiO2000/call2": {
+      "fp32": {
+        "rms": 1.0028166187835714e-05,
+        "maximum": 4.107761096044937e-05,
+        "energy_per_atom": 1.4240902757592267e-05,
+        "stress_max": 1.5609235620196726e-07
+      },
+      "jet": {
+        "rms": 1.3095386492358189e-06,
+        "maximum": 4.053573777466901e-06,
+        "energy_per_atom": 1.3752621507592266e-05,
+        "stress_max": 7.348828792827673e-08
+      },
+      "passed": true,
+      "phases": [
+        "capture"
+      ]
+    },
+    "omat_pbe/SiO2": {
+      "fp32": {
+        "rms": 7.116064730697295e-06,
+        "maximum": 4.849627533332068e-05,
+        "energy_per_atom": 1.7287319764768148e-06,
+        "stress_max": 6.26705940502334e-08
+      },
+      "jet": {
+        "rms": 1.8491376972875995e-06,
+        "maximum": 2.5325968351808115e-05,
+        "energy_per_atom": 1.4574646153657038e-06,
+        "stress_max": 4.562581580776215e-09
+      },
+      "passed": true
+    },
+    "omat_pbe/SiO2/call1": {
+      "fp32": {
+        "rms": 7.116064730697295e-06,
+        "maximum": 4.849627533332068e-05,
+        "energy_per_atom": 1.7287319764768148e-06,
+        "stress_max": 6.26705940502334e-08
+      },
+      "jet": {
+        "rms": 1.8237333213110598e-06,
+        "maximum": 2.443708734745087e-05,
+        "energy_per_atom": 1.7287319764768148e-06,
+        "stress_max": 5.294721079976417e-09
+      },
+      "passed": true,
+      "phases": [
+        "eager"
+      ]
+    },
+    "omat_pbe/SiO2/call2": {
+      "fp32": {
+        "rms": 7.116064730697295e-06,
+        "maximum": 4.849627533332068e-05,
+        "energy_per_atom": 1.7287319764768148e-06,
+        "stress_max": 6.26705940502334e-08
+      },
+      "jet": {
+        "rms": 1.8655283145158835e-06,
+        "maximum": 2.5325968351808115e-05,
+        "energy_per_atom": 1.4574646153657038e-06,
+        "stress_max": 4.562581580776215e-09
+      },
+      "passed": true,
+      "phases": [
+        "capture"
+      ]
+    },
+    "omat_pbe/Al2O3": {
+      "fp32": {
+        "rms": 8.177070924341603e-06,
+        "maximum": 6.208291289855339e-05,
+        "energy_per_atom": 1.0173226073675324e-06,
+        "stress_max": 1.9340769602527175e-07
+      },
+      "jet": {
+        "rms": 1.86254139258627e-06,
+        "maximum": 1.3854551070835441e-05,
+        "energy_per_atom": 7.731819823675323e-07,
+        "stress_max": 1.4593761699099872e-08
+      },
+      "passed": true
+    },
+    "omat_pbe/Al2O3/call1": {
+      "fp32": {
+        "rms": 8.177070924341603e-06,
+        "maximum": 6.208291289855339e-05,
+        "energy_per_atom": 1.0173226073675324e-06,
+        "stress_max": 1.9340769602527175e-07
+      },
+      "jet": {
+        "rms": 1.835577579372861e-06,
+        "maximum": 1.0361206932429923e-05,
+        "energy_per_atom": 1.7497444823675324e-06,
+        "stress_max": 8.254003147634137e-09
+      },
+      "passed": true,
+      "phases": [
+        "eager"
+      ]
+    },
+    "omat_pbe/Al2O3/call2": {
+      "fp32": {
+        "rms": 8.177070924341603e-06,
+        "maximum": 6.208291289855339e-05,
+        "energy_per_atom": 1.0173226073675324e-06,
+        "stress_max": 1.9340769602527175e-07
+      },
+      "jet": {
+        "rms": 1.8797494439367603e-06,
+        "maximum": 1.576189970364794e-05,
+        "energy_per_atom": 1.5056038573675324e-06,
+        "stress_max": 1.4593761699099872e-08
+      },
+      "passed": true,
+      "phases": [
+        "capture"
+      ]
+    }
+  },
+  "failures": [],
+  "diagnostics": {
+    "dynamic/pbc": [
+      {
+        "fp32": {
+          "rms": 4.7688615447917594e-06,
+          "maximum": 9.381437480221466e-06,
+          "energy_per_atom": 1.1954935151455477e-06,
+          "stress_max": 7.401606126058394e-08
+        },
+        "jet": {
+          "rms": 8.780450332337994e-07,
+          "maximum": 2.0609784216335525e-06,
+          "energy_per_atom": 3.477830116733255e-07,
+          "stress_max": 1.32175100394814e-07
+        },
+        "passed": true
+      },
+      {
+        "fp32": {
+          "rms": 4.605613456808585e-06,
+          "maximum": 9.46289755557328e-06,
+          "energy_per_atom": 3.477830116733255e-07,
+          "stress_max": 5.6495555251687667e-08
+        },
+        "jet": {
+          "rms": 8.616895658802209e-07,
+          "maximum": 2.0297945302564374e-06,
+          "energy_per_atom": 3.477830116733255e-07,
+          "stress_max": 1.3106915488310302e-07
+        },
+        "passed": true
+      },
+      {
+        "fp32": {
+          "rms": 1.7266685102090554e-06,
+          "maximum": 4.991017969158476e-06,
+          "energy_per_atom": 1.201873674163936e-06,
+          "stress_max": 1.3357532183946516e-07
+        },
+        "jet": {
+          "rms": 1.6048071983363923e-06,
+          "maximum": 3.500781266185457e-06,
+          "energy_per_atom": 3.541631706917138e-07,
+          "stress_max": 7.481957014967427e-08
+        },
+        "passed": true
+      },
+      {
+        "fp32": {
+          "rms": 4.50082249626833e-06,
+          "maximum": 1.2806087477668093e-05,
+          "energy_per_atom": 7.587393848022354e-07,
+          "stress_max": 1.1015178906460463e-07
+        },
+        "jet": {
+          "rms": 1.771070821544188e-06,
+          "maximum": 4.282623274787234e-06,
+          "energy_per_atom": 8.897111866998684e-08,
+          "stress_max": 7.788471156509533e-08
+        },
+        "passed": true
+      },
+      {
+        "fp32": {
+          "rms": 4.6202075069282636e-06,
+          "maximum": 9.418194071547648e-06,
+          "energy_per_atom": 3.477830116733255e-07,
+          "stress_max": 2.7754932592042252e-08
+        },
+        "jet": {
+          "rms": 9.380413738233113e-07,
+          "maximum": 2.1559733226639982e-06,
+          "energy_per_atom": 3.477830116733255e-07,
+          "stress_max": 1.3042887053835335e-07
+        },
+        "passed": true
+      }
+    ],
+    "dynamic/cutoff": [
+      {
+        "fp32": {
+          "rms": 2.2258415777395757e-06,
+          "maximum": 5.112811574559117e-06,
+          "energy_per_atom": 1.2709048474353797e-06,
+          "stress_max": 4.776930312899372e-10
+        },
+        "jet": {
+          "rms": 2.807482355888751e-07,
+          "maximum": 6.092343238783826e-07,
+          "energy_per_atom": 6.609077729535784e-10,
+          "stress_max": 1.043835778447369e-10
+        },
+        "passed": true
+      },
+      {
+        "fp32": {
+          "rms": 1.6698123297492928e-07,
+          "maximum": 4.1520842497533295e-07,
+          "energy_per_atom": 1.356895526309169e-07,
+          "stress_max": 1.2320864435037132e-10
+        },
+        "jet": {
+          "rms": 1.0351135561214895e-07,
+          "maximum": 2.857163625691328e-07,
+          "energy_per_atom": 1.356895526309169e-07,
+          "stress_max": 1.2320864435037132e-10
+        },
+        "passed": true
+      },
+      {
+        "fp32": {
+          "rms": 2.2258415777395757e-06,
+          "maximum": 5.112811574559117e-06,
+          "energy_per_atom": 1.2709048474353797e-06,
+          "stress_max": 4.776930312899372e-10
+        },
+        "jet": {
+          "rms": 2.807482355888751e-07,
+          "maximum": 6.092343238783826e-07,
+          "energy_per_atom": 6.609077729535784e-10,
+          "stress_max": 1.043835778447369e-10
+        },
+        "passed": true
+      }
+    ],
+    "dynamic/repeat": [
+      {
+        "fp32": {
+          "rms": 1.6838078800655515e-06,
+          "maximum": 5.670883448183686e-06,
+          "energy_per_atom": 1.201873674163936e-06,
+          "stress_max": 9.306278987491687e-08
+        },
+        "jet": {
+          "rms": 1.70783843291503e-06,
+          "maximum": 3.560385911404937e-06,
+          "energy_per_atom": 3.541631706917138e-07,
+          "stress_max": 7.994184437511154e-08
+        },
+        "passed": true
+      },
+      {
+        "fp32": {
+          "rms": 1.5229778140282783e-06,
+          "maximum": 4.41173532723417e-06,
+          "energy_per_atom": 1.201873674163936e-06,
+          "stress_max": 1.279873864390435e-07
+        },
+        "jet": {
+          "rms": 1.6997532808022649e-06,
+          "maximum": 3.576218395242789e-06,
+          "energy_per_atom": 3.541631706917138e-07,
+          "stress_max": 7.854486049844317e-08
+        },
+        "passed": false
+      },
+      {
+        "fp32": {
+          "rms": 1.4858837043474322e-06,
+          "maximum": 4.19659981418935e-06,
+          "energy_per_atom": 1.201873674163936e-06,
+          "stress_max": 8.305107221731611e-08
+        },
+        "jet": {
+          "rms": 1.5596895473489288e-06,
+          "maximum": 3.2064833314290886e-06,
+          "energy_per_atom": 3.541631706917138e-07,
+          "stress_max": 7.38882476383762e-08
+        },
+        "passed": true
+      }
+    ],
+    "fixed_reference": [
+      {
+        "fp32": {
+          "rms": 1.7266685102090554e-06,
+          "maximum": 4.991017969158476e-06,
+          "energy_per_atom": 1.201873674163936e-06,
+          "stress_max": 1.3357532183946516e-07
+        },
+        "jet": {
+          "rms": 1.7078384326923074e-06,
+          "maximum": 3.5603859109608477e-06,
+          "energy_per_atom": 3.541631706917138e-07,
+          "stress_max": 7.994184431005941e-08
+        },
+        "passed": true
+      },
+      {
+        "fp32": {
+          "rms": 1.7266685102090554e-06,
+          "maximum": 4.991017969158476e-06,
+          "energy_per_atom": 1.201873674163936e-06,
+          "stress_max": 1.3357532183946516e-07
+        },
+        "jet": {
+          "rms": 1.6997532807954175e-06,
+          "maximum": 3.576218394729311e-06,
+          "energy_per_atom": 3.541631706917138e-07,
+          "stress_max": 7.854486044813619e-08
+        },
+        "passed": true
+      },
+      {
+        "fp32": {
+          "rms": 1.7266685102090554e-06,
+          "maximum": 4.991017969158476e-06,
+          "energy_per_atom": 1.201873674163936e-06,
+          "stress_max": 1.3357532183946516e-07
+        },
+        "jet": {
+          "rms": 1.5596895474008185e-06,
+          "maximum": 3.206483332606966e-06,
+          "energy_per_atom": 3.541631706917138e-07,
+          "stress_max": 7.38882475750588e-08
+        },
+        "passed": true
+      }
+    ],
+    "first_changed_replay": [
+      {
+        "fp32": {
+          "rms": 1.7266685102090554e-06,
+          "maximum": 4.991017969158476e-06,
+          "energy_per_atom": 1.201873674163936e-06,
+          "stress_max": 1.3357532183946516e-07
+        },
+        "jet": {
+          "rms": 1.68560837555269e-06,
+          "maximum": 3.5790123624531572e-06,
+          "energy_per_atom": 3.541631706917138e-07,
+          "stress_max": 7.481957014967427e-08
+        },
+        "passed": true
+      }
+    ]
+  },
+  "exceptions": {
+    "dynamic/pbc": [],
+    "dynamic/cutoff": [],
+    "dynamic/repeat": [
+      1
+    ],
+    "fixed_reference": [],
+    "first_changed_replay": []
+  },
+  "profile": {
+    "kernels": {
+      "fwd_kernel": 2,
+      "bwd_kernel": 2,
+      "tbwd_vec_kernel": 2
+    },
+    "cuEq": [
+      "SegmentedPolynomialFromUniform1dJit",
+      "SegmentedPolynomialFromUniform1dJit"
+    ],
+    "graph_launches": 1
+  }
+}
