@@ -1,0 +1,105 @@
+# JET-MLIPs, Copyright (c) 2026 Jaekyun Yoo
+# Modifications by Jinbo Zhu, Copyright (c) 2026 Jinbo Zhu
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+diff --git a/jet_mace/convert.py b/jet_mace/convert.py
+--- a/jet_mace/convert.py
++++ b/jet_mace/convert.py
+@@ -96,7 +96,7 @@
+     avg = False   # lin_w also holds a residual block's 1/avg_num_neighbors (the patched block then skips its division)
+     layer = 0   # index of the block (class default: older pickles, where every block gathers its own table index)
+ 
+-    def __init__(self, model, i, radial_table: int = DEFAULT_N, layout: str = 'mul_ir', species=None):
++    def __init__(self, model, i, radial_table: int = DEFAULT_N, layout: str = 'mul_ir', species=None, *, prebuilt=None):
+         super().__init__()
+         block = model.interactions[i]
+         self.layer = i
+@@ -114,17 +114,17 @@
+         if self.n_split > 1 and self.n_table <= 0:
+             raise NotImplementedError('jet_mace: training (radial_table=0) is not supported for mul > 128')
+         # plain attribute (not a submodule): rebuilds the per-pair tables for a species set on demand
+-        self._make_table = TableBuilder(model, i, self.n_table) if self.n_table > 0 else None
++        self._make_table = TableBuilder(model, i, self.n_table) if self.n_table > 0 and prebuilt is None else None
+         self.r_max = float(model.radial_embedding.cutoff_fn.r_max)
+         self.register_buffer('atomic_numbers', model.atomic_numbers.clone(), persistent=False)
+         self.register_buffer('table', torch.zeros(0), persistent=False)
+         self.register_buffer('zz', torch.zeros(0, dtype=torch.int32), persistent=False)
+         self.species = None   # Z set the per-pair table was built for (Agnesi models), else None
+         if radial_table > 0 and (species is not None or not hasattr(model.radial_embedding, 'distance_transform')):
+-            self._build_table(species)
++            self._build_table(species, prebuilt)
+         # the block's Linear after the convolution, on the kernel's mul_ir output (its irreps_in, the simplified irreps_mid,
+         # is the same layout): one CUDA op instead of a layout copy of the layer's largest tensor, a GEMM per path and a cat
+-        lw = linear_paths(block.linear) if (isinstance(block.linear, o3.Linear) and self.n_table > 0
++        lw = linear_paths(block.linear) if (isinstance(getattr(block, 'linear', None), o3.Linear) and self.n_table > 0
+                                             and _LIN_HOOK is not None) else None
+         # layer 0 of the non-residual block types: linear, 1/avg_num_neighbors and skip_tp (irreps_out -> irreps_out, per
+         # element) as one map per element. Layer 0 only: it sees the element of every row on several LAMMPS ranks too
+@@ -156,8 +156,11 @@
+             node_feats = to_mul_ir(node_feats, self.blocks_x)
+         return self._conv(node_feats, vec, sender, receiver, n_out, node_attrs)   # with the block's Linear if self.lin; in the caller's layout
+ 
+-    def _build_table(self, species):
+-        rt = self._make_table(species)
++    def _build_table(self, species, rt=None):
++        if rt is None:
++            if self._make_table is None:
++                raise ValueError(f'jet_mace: species {species} outside static table {sorted(self.species)}')
++            rt = self._make_table(species)
+         tab = rt.tab.to(self.atomic_numbers.device)
+         if self.n_split > 1:
+             # the jet W layout is channel-contiguous per live path (column p*mul + u): keep each slice
+diff --git a/jet_mace/ase_graph.py b/jet_mace/ase_graph.py
+--- a/jet_mace/ase_graph.py
++++ b/jet_mace/ase_graph.py
+@@ -60,15 +60,19 @@
+     if mod is None or getattr(mod.MACECalculator.calculate, 'jet', False):
+         return
+     try:
+-        from mace.modules.macetp_hook import macetp_nl_device
++        mod.MACECalculator.calculate = make_step(mod.MACECalculator.calculate)
+     except ImportError:
+         return
++
++
++def make_step(orig):
++    """Return an ASE graph step that can also be bound to a single calculator."""
++    from mace.modules.macetp_hook import macetp_nl_device
+     from ase.calculators.calculator import Calculator, all_changes
+     from ase.stress import full_3x3_to_voigt_6_stress
+     from mace.data import get_neighborhood
+     from mace.tools.scatter import scatter_sum
+     from mace.tools.utils import atomic_numbers_to_indices
+-    orig = mod.MACECalculator.calculate
+ 
+     def calculate(self, atoms=None, properties=None, system_changes=all_changes):
+         g = _graph(self, macetp_nl_device)
+@@ -86,15 +90,18 @@
+             e0 = model.atomic_energies_fn(one_hot).index_select(1, g.model.head)[:, 0].detach()   # upstream's node_e0
+             g.jet_z = atoms.numbers.copy(), types, e0, scatter_sum(e0, torch.zeros_like(types), dim=0, dim_size=1)
+         # upstream's list (AtomicData.from_config): the cell completed along the non-periodic directions
+-        ei, _, unit_shifts, cell = get_neighborhood(atoms.positions, self.r_max, tuple(atoms.pbc), np.array(atoms.cell),
++        ei, shifts, unit_shifts, cell = get_neighborhood(atoms.positions, self.r_max, tuple(atoms.pbc), np.array(atoms.cell),
+                                                     device=dev)
+         if ei.shape[1] <= 1:
+             return orig(self, atoms, properties, system_changes)
+         Calculator.calculate(self, atoms)
+         pos = torch.as_tensor(atoms.positions, device=dev)
+-        p = pos.to(g.dtype)
+-        # upstream's edge vectors at zero strain, in the model's dtype (get_symmetric_displacement)
+-        vec = p[ei[1]] - p[ei[0]] + unit_shifts.to(g.dtype) @ torch.as_tensor(cell, dtype=g.dtype, device=dev)
++        if getattr(self, 'convert2fp64', False):
++            # Use double precision for the periodic displacement and the virial.
++            vec = pos[ei[1]] - pos[ei[0]] + shifts
++        else:
++            p = pos.to(g.dtype)
++            vec = p[ei[1]] - p[ei[0]] + unit_shifts.to(g.dtype) @ torch.as_tensor(cell, dtype=g.dtype, device=dev)
+         _, types, e0, e0_sum = g.jet_z
+         e, forces, w = g.compute(types, ei[0], ei[1], vec, pos)
+         # e = e0 + interaction energy, each fp32, added in fp64 (ScaleShiftMACE): the difference is the latter again
+@@ -108,4 +115,4 @@
+                         'forces': forces.to(g.dtype).cpu().numpy() * (eu / lu),
+                         'stress': full_3x3_to_voigt_6_stress(stress)}
+     calculate.jet = True
+-    mod.MACECalculator.calculate = calculate
++    return calculate

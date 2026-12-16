@@ -1,0 +1,75 @@
+# MACE, Copyright (c) 2022 ACEsuit/mace (MIT)
+# JET-MLIPs, Copyright (c) 2026 Jaekyun Yoo
+# Modifications by Jinbo Zhu, Copyright (c) 2026 Jinbo Zhu
+
+diff --git a/mace/modules/blocks.py b/mace/modules/blocks.py
+--- a/mace/modules/blocks.py
++++ b/mace/modules/blocks.py
+@@ -1246,6 +1246,8 @@
+ 
+ @compile_mode("script")
+ class RealAgnosticResidualNonLinearInteractionBlock(InteractionBlock):
++    _macetp_mh_hook = True  # the original JET patch only added edge_vectors here
++
+     def _setup(self) -> None:
+         if not hasattr(self, "cueq_config"):
+             self.cueq_config = None
+@@ -1391,27 +1393,41 @@
+         )
+         node_feats = node_feats_attrs[:, : node_feats.shape[-1]]
+         node_attrs = node_feats_attrs[:, node_feats.shape[-1] :]
+-        source_embedding = self.source_embedding(node_attrs)
+-        target_embedding = self.target_embedding(node_attrs)
+-        edge_feats = torch.cat(
+-            [
+-                edge_feats,
+-                source_embedding[edge_index[0]],
+-                target_embedding[edge_index[1]],
+-            ],
+-            dim=-1,
+-        )
+-        tp_weights = self.conv_tp_weights(edge_feats)
+-
+-        edge_density = torch.tanh(self.density_fn(edge_feats) ** 2)
+-        if cutoff is not None:
+-            tp_weights = tp_weights * cutoff
+-            edge_density = edge_density * cutoff
++
++        message: Optional[torch.Tensor] = None
++        edge_density: Optional[torch.Tensor] = None
++        if not torch.jit.is_scripting():
++            message = macetp_fused(self, node_feats, edge_vectors, edge_index, node_attrs)
++            if message is not None and self.macetp.rho_table.numel():
++                # macetp_all_fused passes lengths here. Both tables include cutoff.
++                edge_density = self.macetp.edge_density(edge_feats)
++        tp_weights = torch.zeros(0)
++        if edge_density is None:
++            source_embedding = self.source_embedding(node_attrs)
++            target_embedding = self.target_embedding(node_attrs)
++            edge_feats = torch.cat(
++                [
++                    edge_feats,
++                    source_embedding[edge_index[0]],
++                    target_embedding[edge_index[1]],
++                ],
++                dim=-1,
++            )
++            if message is None:
++                tp_weights = self.conv_tp_weights(edge_feats)
++
++            edge_density = torch.tanh(self.density_fn(edge_feats) ** 2)
++            if cutoff is not None:
++                if message is None:
++                    tp_weights = tp_weights * cutoff
++                edge_density = edge_density * cutoff
+         density = scatter_sum(
+             src=edge_density, index=edge_index[1], dim=0, dim_size=num_nodes
+         )
+ 
+-        if hasattr(self, "conv_fusion"):
++        if message is not None:
++            pass
++        elif hasattr(self, "conv_fusion"):
+             message = self.conv_tp(node_feats, edge_attrs, tp_weights, edge_index)
+         else:
+             mji = self.conv_tp(
