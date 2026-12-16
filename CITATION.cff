@@ -1,0 +1,98 @@
+cff-version: 1.2.0
+type: software
+title: jet-mace
+version: "0.1.0"
+message: >-
+  Cite this adapter together with the JET-MLIPs paper and software,
+  the MACE architecture and the MACE-MH-1 model listed below.
+authors:
+  - family-names: Zhu
+    given-names: Jinbo
+license: CC-BY-NC-SA-4.0
+abstract: >-
+  An ASE calculator for GPU-accelerated MACE-MH-1 molecular dynamics
+  in fully periodic Al-Si-O systems.
+keywords:
+  - molecular dynamics
+  - interatomic potentials
+  - MACE
+  - CUDA
+references:
+  - type: article
+    title: >-
+      Accelerating Equivariant Interatomic Potentials for Molecular Dynamics
+      through Radial tabulation and Kernel Fusion
+    authors:
+      - family-names: Yoo
+        given-names: Jaekyun
+      - family-names: Ju
+        given-names: Suyeon
+    year: 2026
+    journal: arXiv
+    doi: 10.48550/arXiv.2611.31865
+    url: https://arxiv.org/abs/2611.31865
+  - type: software
+    title: JET-MLIPs
+    authors:
+      - family-names: Yoo
+        given-names: Jaekyun
+    repository-code: https://github.com/yanselmo-jk/jet-mlips
+    commit: 3abfa5a75a24e6c8617113e1e6592b5a7a5f8be0
+  - type: conference-paper
+    title: "MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields"
+    authors:
+      - {family-names: Batatia, given-names: Ilyes}
+      - {family-names: Kovács, given-names: Dávid Péter}
+      - {family-names: Simm, given-names: Gregor N. C.}
+      - {family-names: Ortner, given-names: Christoph}
+      - {family-names: Csányi, given-names: Gábor}
+    year: 2022
+    collection-title: Advances in Neural Information Processing Systems
+    volume: 35
+    start: 11423
+    end: 11436
+    url: https://proceedings.neurips.cc/paper_files/paper/2022/hash/4a36c3c51af11ed9f34615b81edb5bbc-Abstract-Conference.html
+  - type: article
+    title: The Design Space of E(3)-Equivariant Atom-Centered Interatomic Potentials
+    authors:
+      - {family-names: Batatia, given-names: Ilyes}
+      - {family-names: Batzner, given-names: Simon}
+      - {family-names: Kovács, given-names: Dávid Péter}
+      - {family-names: Musaelian, given-names: Albert}
+      - {family-names: Simm, given-names: Gregor N. C.}
+      - {family-names: Drautz, given-names: Ralf}
+      - {family-names: Ortner, given-names: Christoph}
+      - {family-names: Kozinsky, given-names: Boris}
+      - {family-names: Csányi, given-names: Gábor}
+    year: 2022
+    journal: arXiv
+    doi: 10.48550/arXiv.2205.06643
+    url: https://arxiv.org/abs/2205.06643
+  - type: software
+    title: MACE
+    authors:
+      - name: ACEsuit
+    version: "0.3.16"
+    repository-code: https://github.com/ACEsuit/mace
+  - type: article
+    title: >-
+      Cross Learning between Electronic Structure Theories for Unifying Molecular,
+      Surface, and Inorganic Crystal Foundation Force Fields
+    authors:
+      - {family-names: Batatia, given-names: Ilyes}
+      - {family-names: Lin, given-names: Chen}
+      - {family-names: Hart, given-names: Joseph}
+      - {family-names: Kasoar, given-names: Elliott}
+      - {family-names: Elena, given-names: Alin M.}
+      - {family-names: Norwood, given-names: Sam Walton}
+      - {family-names: Wolf, given-names: Thomas}
+      - {family-names: Csányi, given-names: Gábor}
+    year: 2025
+    journal: arXiv
+    doi: 10.48550/arXiv.2510.25380
+    url: https://arxiv.org/abs/2510.25380
+  - type: software
+    title: MACE-MH-1
+    authors:
+      - name: ACEsuit
+    url: https://github.com/ACEsuit/mace-foundations/releases/tag/mace_mh_1

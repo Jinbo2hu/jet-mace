@@ -1,0 +1,76 @@
+jet-mace
+Copyright (c) 2026 Jinbo Zhu
+Author: Jinbo Zhu
+
+The original project code and JET adaptations are distributed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+license (CC BY-NC-SA 4.0). See LICENSE and
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+JET-MLIPs
+Copyright (c) 2026 Jaekyun Yoo
+https://github.com/yanselmo-jk/jet-mlips
+Revision 3abfa5a75a24e6c8617113e1e6592b5a7a5f8be0
+https://github.com/yanselmo-jk/jet-mlips/blob/3abfa5a75a24e6c8617113e1e6592b5a7a5f8be0/LICENSE
+
+Original method
+Jaekyun Yoo and Suyeon Ju (2026)
+Accelerating Equivariant Interatomic Potentials for Molecular Dynamics
+through Radial tabulation and Kernel Fusion
+https://arxiv.org/abs/2611.31865
+
+This project builds on the original JET convolution, Hermite interpolation,
+ASE graph and cuEquivariance integration. The JET changes allow a prebuilt
+MH-1 table, make the ASE graph step instance-local and retain double
+precision for periodic geometry. The MACE patch extends the JET hook to
+the nonlinear interaction block with directional W and density lookup.
+The original CUDA kernels are used without modification. Please cite
+the JET-MLIPs paper and software for results obtained with this project.
+JET commercial use requires prior written permission from its copyright
+holder.
+
+MACE
+https://github.com/ACEsuit/mace/tree/v0.3.16
+MACE portions of patches retain the MIT license below. The upstream
+JET changes retain their CC BY-NC-SA 4.0 terms.
+
+MH-1 weights
+https://github.com/ACEsuit/mace-foundations/releases/tag/mace_mh_1
+The model is separately distributed under the Academic Software Licence
+https://github.com/gabor1/ASL/blob/main/ASL.md
+https://huggingface.co/mace-foundations/mace-mh-1
+Weights and generated tables are excluded from the repository.
+
+Other dependencies
+ASE provides the calculator interface and Langevin BAOAB integrator.
+https://ase-lib.org/
+NVIDIA cuEquivariance provides linear layers and symmetric contractions.
+https://github.com/NVIDIA/cuEquivariance
+Both packages are installed separately under their own license terms.
+
+Structures
+The eight primitive CIFs in tests/data are from Materials Project entries
+identified by their filenames. examples/POSCAR is derived from mp-9515.
+https://materialsproject.org/
+https://creativecommons.org/licenses/by/4.0/
+The original Materials Project database version was not recorded.
+The SiO2 input comes from a prior cooling run. Its initial packing method
+was not recorded. The Al2O3 input was generated with mpmorph and Packmol.
+https://doi.org/10.1063/1.4812323
+https://doi.org/10.1002/jcc.21224
+Third-party materials retain their respective rights and terms.
+
+MACE license
+MIT License
+
+Copyright (c) 2022 ACEsuit/mace
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
